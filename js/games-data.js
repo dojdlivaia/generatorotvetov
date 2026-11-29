@@ -1135,8 +1135,38 @@ const GAMES = [
     }
   },
   {
-    date: "2026-02-23", organizer: "Квизиум", title: "«Обо всём» #847",
-    venue: "The Tipsy Pub", place: 5, photoUrl: "", photoThumb: ""
+    date: "2026-02-23", organizer: "Квизиум", title: "«Обо всём» #847.4",
+    venue: "The Tipsy Pub", place: 5, score: 47.5,
+    photoUrl: "https://findquiz.ru/event/quizium/photo/315392-obo-vsem-847",
+    photoThumb: "https://sun9-80.userapi.com/s/v1/ig2/olwtZzPq-VwSyZZbxjg6k4zg922yCc1pTKDYKQMKpyOItn_AaJGfxDIOZSjBffppkzQkjYeSxQqMPb11IxOIYTgwv6BrhA.jpg?quality=95&as=32x21,48x32,72x48,108x72,160x107,240x160,360x240,480x320,540x360,640x427,720x480,1080x721,1280x854,1440x961,2560x1708&from=bu&cs=640x0",
+    results: {
+      note: "23.02.2026 — The Tipsy Pub • КВИЗИУМ #847.4",
+      roundCount: 8,
+      roundLabels: ["Тур 1", "Тур 2", "Тур 3", "Тур 4", "Тур 5", "Тур 6", "Тур 7", "Тур 8"],
+      team: "Генератор неслучайных ответов",
+      standings: [
+        { place: 1,  team: "Авангард", rounds: [5, 3, 6, 4, 2.5, 9, 4, 20], total: 53.5 },
+        { place: 2,  team: "Отказной гамбит бельгийского Шлёпы", rounds: [4, 5, 6, 3, 3.5, 6, 8, 17], total: 52.5 },
+        { place: 3,  team: "Год с ЗИЛа", rounds: [3, 5, 6, 3, 4, 6, 8, 17], total: 52 },
+        { place: 4,  team: "Новичок", rounds: [3, 3, 6, 2, 3.5, 5, 8, 19], total: 49.5 },
+        { place: 5,  team: "Генератор неслучайных ответов", rounds: [3, 6, 6, 2, 2.5, 1, 8, 19], total: 47.5 },
+        { place: 6,  team: "Самоа", rounds: [5, 5, 1, 5, 4.5, 1, 8, 17], total: 46.5 },
+        { place: 7,  team: "Нихаома", rounds: [3, 4, 6, 3, 2.5, 5, 8, 14], total: 45.5 },
+        { place: 8,  team: "Крокодилопотамyc разумный", rounds: [5, 5, 1, 2, 3.5, 3, 4, 20], total: 43.5 },
+        { place: 9,  team: "Мокрые усы", rounds: [4, 3, 6, 2, 3.5, 4, 4, 17], total: 43.5 },
+        { place: 10, team: "Злопастный Брандашмыг", rounds: [3, 3, 4, 4, 1.5, 4, 6, 15], total: 40.5 },
+        { place: 11, team: "личики кирпичиком", rounds: [2, 1, 2, 4, 3.5, 5, 6, 16], total: 39.5 },
+        { place: 12, team: "Кастрюля судьбы", rounds: [4, 4, 5, 3, 3.5, 4, 4, 11], total: 38.5 },
+        { place: 13, team: "Девчули-хахотули", rounds: [3, 2, 2, 3, 2.5, 8, 4, 12], total: 36.5 },
+        { place: 14, team: "ПРОФыТРОЛИ", rounds: [5, 2, 4, 4, 2.5, 0, 4, 12], total: 33.5 },
+        { place: 15, team: "Мы все твои дети", rounds: [4, 4, 2, 3, 3, 4, 4, 9], total: 33 },
+        { place: 16, team: "Foxilem", rounds: [5, 3, 3, 0, 2, 3, 4, 10], total: 30 },
+        { place: 17, team: "Сборная солянка", rounds: [3, 3, 4, 3, 2, 1, 0, 11], total: 27 },
+        { place: 18, team: "Орден сутулой собаки", rounds: [5, 3, 5, 1, 3, 0, 2, 7], total: 26 },
+        { place: 19, team: "Пуськи", rounds: [4, 2, 1, 2, 2, 1, 2, 7], total: 21 },
+        { place: 20, team: "Алкогольное брожение мысли", rounds: [2, 2, 0, 2, 2.5, 1, 0, 9], total: 18.5 }
+      ]
+    }
   },
   {
     date: "2026-02-14", organizer: "Квизиум", title: "«Обо всём» #845",
@@ -1435,10 +1465,6 @@ const GAMES = [
       { place: 23, team: "«Первоцветы»", rounds: [2, 1, 3, 5, 1, 0, 0, 0], total: 12 }
       ]
     }
-  },
-  {
-    date: "2025-10-25", organizer: "Квизиум", title: "«Обо всём» #811",
-    venue: "The Tipsy Pub", place: null, photoUrl: "", photoThumb: ""
   },
 
   /* ================= 2025 (сентябрь) ================= */
