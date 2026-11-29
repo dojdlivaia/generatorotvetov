@@ -851,7 +851,7 @@ const GAMES = [
     date: "2026-06-07", organizer: "Эйнштейн Party", title: "Классика №526_1",
     venue: "OldSchool Pub Маяковская", place: 11, score: 47,
     photoUrl: "https://findquiz.ru/event/einstein-party/photo/330755-klassika-526-1",
-    photoThumb: "",
+    photoThumb: "https://sun9-66.userapi.com/s/v1/ig2/wdjoSkaRdN7kqOBxr1Eus8jLQ61lBGzr0MN4an1XFG1ltZ2Hrg_vnpyCJfoZPC6UN49N9tkSLU370lU2bdie2PUDLYoOrA.jpg?quality=95&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960,720x1080,1080x1620,1280x1920,1440x2160,1707x2560&from=bu&cs=640x0",
     results: {
       note: "2026-06-07 • Эйнштейн Party — Классика №526_1 (источник: albertparty.ru/game/27052)",
       roundCount: 8,
@@ -1077,7 +1077,30 @@ const GAMES = [
   },
   {
     date: "2026-03-14", organizer: "Квизиум", title: "Азартный [Новички] #46",
-    venue: "Lions Head Pub", place: 4, photoUrl: "", photoThumb: ""
+    venue: "Lion's Head Pub", place: 4, score: 55.5,
+    photoUrl: "https://findquiz.ru/event/quizium/photo/318196-azartnyy-novichki-46",
+    photoThumb: "https://sun9-65.userapi.com/s/v1/ig2/tS9qVE8do87bBtvm8G8oTZpl9Pzzrl1JG9ybTSSagJ5I0AEHuSxveTG0dZFCpL84XtbCqIPt9QGl3JaILAQTE_V9.jpg?quality=95&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960,720x1080,1080x1620,1280x1920,1440x2160,1707x2560&from=bu&cs=640x0",
+    results: {
+      note: "14.03.2026 — Lion's Head Pub • АЗАРТНЫЙ [Новички] #46",
+      roundCount: 8,
+      roundLabels: ["Тур 1", "Тур 2", "Тур 3", "Тур 4", "Тур 5", "Тур 6", "Тур 7", "Тур 8"],
+      team: "Генератор неслучайных ответов",
+      standings: [
+        { place: 1,  team: "Запись дубля", rounds: [5, 8, 9.5, 5, 4, 9, 6, 14], total: 60.5 },
+        { place: 2,  team: "Сковородка", rounds: [5, 12, 8, 4, 3, 9, 4.5, 12], total: 57.5 },
+        { place: 3,  team: "Алопеция трапеции", rounds: [4, 8, 7.5, 4, 3, 10, 6, 13], total: 55.5 },
+        { place: 4,  team: "Генератор неслучайных ответов", rounds: [6, 5, 8.5, 6, 4, 10, 6, 10], total: 55.5 },
+        { place: 5,  team: "Дети цыганки Азы", rounds: [4, 5, 7.5, 6, 2, 10, 4.5, 10], total: 49 },
+        { place: 6,  team: "Случайные свидетели", rounds: [5, 4.5, 9, 6, 3, 10, 4.5, 6], total: 48 },
+        { place: 7,  team: "Бабый Бар", rounds: [4, 4.5, 10.5, 6, 3, 10, 3, 6], total: 47 },
+        { place: 8,  team: "Все твои друзья ...", rounds: [4, 6, 9, 6, 3, 10, 3, 3], total: 44 },
+        { place: 9,  team: "Адам в хорошие руки", rounds: [4, 4.5, 6.5, 5, 2, 7, 6, 8], total: 43 },
+        { place: 10, team: "Пель и Мень смешат на помощь", rounds: [3, 7, 5.5, 6, 3, 8, 3, 6], total: 41.5 },
+        { place: 11, team: "Мандаринчики", rounds: [2, 6, 7.5, 5, 3, 9, 4.5, 3], total: 40 },
+        { place: 12, team: "Счастливые люди", rounds: [5, 3.5, 4.5, 5, 3, 10, 3, 2], total: 36 },
+        { place: 13, team: "Тупой еще тупее", rounds: [3, 6, 3, 4, 2, 4, 1.5, 3], total: 26.5 }
+      ]
+    }
   },
 
   /* ================= 2026 (февраль) ================= */
@@ -1208,7 +1231,7 @@ const GAMES = [
     date: "2025-12-18", organizer: "Квизиум", title: "«Обо всём» #828",
     venue: "The Tipsy Pub", place: 9,
     photoUrl: "https://findquiz.ru/event/quizium/photo/305260-obo-vsem-828",
-    photoThumb: "",
+    photoThumb: "https://sun9-47.userapi.com/s/v1/ig2/muwgAVioEggZlwJYZRU2D_Nk6WhC0_zIx4yOCN55rcIaKX4lGeH8axR3D-t29TypWqBPr6ZydlSTWoeB5SP19Ph7.jpg?quality=95&as=32x21,48x32,72x48,108x72,160x107,240x160,360x240,480x320,540x360,640x427,720x480,1080x720,1280x853,1440x960,2560x1707&from=bu&cs=640x0",
     results: {
       note: "18 декабря 2025, четверг • The Tipsy Pub • КВИЗИУМ #828",
       roundCount: 8,
