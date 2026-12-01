@@ -1417,7 +1417,9 @@ const GAMES = [
   },
   {
     date: "2025-11-30", organizer: "Squiz", title: "#930.3",
-    venue: "Москва", place: 4, photoUrl: "", photoThumb: "",
+    venue: "Москва", place: 4, 
+      photoUrl: "https://vk.ru/album-140791428_309299298", 
+      photoThumb: "https://sun9-51.vkuserphoto.ru/s/v1/ig2/S0VIHxg_ev1SjJScQTwEtIzLiW40ddeUuu60JbA4jMBgRen5dinqxeMHsblhZO52lDh6FS5xII0asYO96aqvlU1C.jpg?quality=95&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960,720x1080,1080x1620,1280x1920,1440x2160,1600x2400&from=bu&cs=1600x0",
     results: {
       note: "30 ноября 2025, воскресенье • Москва • Squiz #930.3",
       roundCount: 7,
@@ -1486,7 +1488,9 @@ const GAMES = [
   /* ================= 2025 (октябрь) ================= */
   {
     date: "2025-10-29", organizer: "Эйнштейн Party", title: "Классика №494_3",
-    venue: "Metafora Bar", place: 15, score: 32, photoUrl: "", photoThumb: "",
+    venue: "Metafora Bar", place: 15, score: 32, 
+      photoUrl: "https://findquiz.ru/event/einstein-party/photo/293772-klassika-494-3", 
+      photoThumb: "https://sun9-67.userapi.com/s/v1/ig2/U0_sEU9YJOPSOkImakJBaY6dCuIOL3dwzR8ucMPBCSTgfFC83AqE0YYqqhGxnA__jES_vjKkzgpksE1kof64vZzD.jpg?quality=95&as=32x21,48x32,72x48,108x72,160x107,240x160,360x240,480x320,540x361,640x427,720x481,1080x721,1280x855,1440x961,1920x1282&from=bu&cs=640x0",
     results: {
       note: "2025-10-29 • Эйнштейн Party — Классика №494_3 (источник: albertparty.ru/game/23400)",
       roundCount: 8,
@@ -1527,7 +1531,9 @@ const GAMES = [
   },
   {
     date: "2025-09-20", organizer: "Squiz", title: "Игра 910.2",
-    venue: "Coin hall", place: 7, photoUrl: "", photoThumb: "",
+    venue: "Coin hall", place: 7, 
+      photoUrl: "https://findquiz.ru/event/squiz/photo/291216-igra-910-2", 
+      photoThumb: "https://sun9-37.userapi.com/s/v1/ig2/D8KwDu-klCmUywTBpSs2dE32iHvv653zddcJoLSM1x0lugSOdCYsz49gQo_4kKJuUiiEpVgi8vcARfDOvWT9b5Ad.jpg?quality=95&as=32x21,48x32,72x48,108x72,160x107,240x160,360x240,480x320,540x360,640x427,720x480,1080x720,1280x853,1440x960,1920x1280&from=bu&cs=640x0",
     results: {
       note: "20 сентября 2025, суббота • Coin hall • Squiz #910.2",
       roundCount: 7,
@@ -1561,7 +1567,9 @@ const GAMES = [
   },
   {
     date: "2025-09-13", organizer: "Эйнштейн Party", title: "FUN #324_4",
-    venue: "Nebar Moscow", place: 7, score: 41.5, photoUrl: "", photoThumb: "",
+    venue: "Nebar Moscow", place: 7, score: 41.5, 
+      photoUrl: "https://findquiz.ru/event/einstein-party/photo/289634-fun-324-4", 
+      photoThumb: "https://sun9-47.userapi.com/s/v1/ig2/8pY-RxBFCcJRqHMwV8dU-IJlRdOeKdrY3WekE9b6hTHP-0sMyDRlNBGlMrqMYxDcI_yuF53s9eWI6b7vHGeTaqv-.jpg?quality=95&as=32x21,48x32,72x48,108x72,160x107,240x160,360x240,480x320,540x360,640x427,720x480,1080x720,1280x853,1440x960,1920x1280&from=bu&cs=640x0",
     results: {
       note: "2025-09-13 • Эйнштейн Party — FUN #324_4 (источник: albertparty.ru/game/22870)",
       roundCount: 8,
