@@ -1202,7 +1202,30 @@ const GAMES = [
   },
 
   /* ================= 2026 (январь) ================= */
-  {
+    {
+    date: "2026-01-31", organizer: "Квизиум", title: "[Новички] #841",
+    venue: "Жажда", place: 3, score: 37,
+    photoUrl: "https://findquiz.ru/event/quizium/photo/310938-obo-vsem-novichki-841",
+    photoThumb: "https://sun9-46.userapi.com/s/v1/ig2/CDOMV15IIgF8ORbxz4UbmuwY4Lg879f_Px3HTr6eDOqi9eVjSVD-Ln194tlDq_5t4MRwY8Cr_2dVnS5xRdeXL4wui8WY9Q.jpg?quality=95&as=32x21,48x32,72x48,108x72,160x107,240x160,360x240,480x320,540x360,640x427,720x480,1080x720,1280x853,1440x960,2560x1707&from=bu&cs=640x0",
+    results: {
+      note: "31.01.2026 — Жажда • КВИЗИУМ [Новички] #841",
+      roundCount: 8,
+      roundLabels: ["Тур 1", "Тур 2", "Тур 3", "Тур 4", "Тур 5", "Тур 6", "Тур 7", "Тур 8"],
+      team: "Генератор неслучайных ответов",
+      standings: [
+        { place: 1, team: "2х2", rounds: [4, 5, 5, 4, 2.5, 8, 4, 12], total: 44.5 },
+        { place: 2, team: "Тубодумы", rounds: [5, 3, 5, 4, 2.5, 8, 2, 13], total: 42.5 },
+        { place: 3, team: "Генератор неслучайных ответов", rounds: [5, 2, 6, 2, 1, 6, 4, 11], total: 37 },
+        { place: 4, team: "Три и нота", rounds: [4, 3, 6, 3, 1, 4, 6, 10], total: 37 },
+        { place: 5, team: "Агрессивные печеньки", rounds: [1, 3, 4, 3, 3, 2, 2, 6], total: 24 },
+        { place: 6, team: "26238", rounds: [5, 2, 5, 2, 1, 4, 0, 5], total: 24 },
+        { place: 7, team: "6 утра", rounds: [2, 3, 4, 1, 1, 5, 0, 6], total: 22 },
+        { place: 8, team: "Тётушки", rounds: [4, 3, 5, 1, 2.5, 3, 0, 2], total: 20.5 },
+        { place: 9, team: "Мисс Марпл отдыхает", rounds: [2, 0, 2, 2, 0, 1, 0, 1], total: 8 }
+      ]
+    }
+  },
+    {
     date: "2026-02-14", organizer: "Квизиум", title: "«Обо всём» #845.2",
     venue: "Lion's Head Pub", place: 5, score: 35.5,
     photoUrl: "https://findquiz.ru/event/quizium/photo/314032-obo-vsem-845",
