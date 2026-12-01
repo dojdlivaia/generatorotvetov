@@ -1169,18 +1169,70 @@ const GAMES = [
     }
   },
   {
-    date: "2026-02-14", organizer: "Квизиум", title: "«Обо всём» #845",
-    venue: "Lions Head Pub", place: 5, photoUrl: "", photoThumb: ""
+    date: "2026-02-14", organizer: "Квизиум", title: "«Обо всём» #845.2",
+    venue: "Lion's Head Pub", place: 5, score: 35.5,
+    photoUrl: "https://findquiz.ru/event/quizium/photo/314032-obo-vsem-845",
+    photoThumb: "https://sun9-85.userapi.com/s/v1/ig2/ENyRpg7NKFoKmD2_pnI1Ob4CzULIq-mB1bfaWlGqeML4Ipd10aafYS7LTfHqy1rLzC6iL6fpHAX0WBeN9Wqi8aCC.jpg?quality=95&as=32x21,48x32,72x48,108x72,160x107,240x160,360x240,480x320,540x360,640x427,720x480,1080x720,1280x854,1440x960,2402x1602&from=bu&cs=640x0",
+    results: {
+      note: "14.02.2026 — Lion's Head Pub • КВИЗИУМ #845.2",
+      roundCount: 8,
+      roundLabels: ["Тур 1", "Тур 2", "Тур 3", "Тур 4", "Тур 5", "Тур 6", "Тур 7", "Тур 8"],
+      team: "Генератор неслучайных ответов",
+      standings: [
+        { place: 1,  team: "Сковородка", rounds: [5, 3, 5, 5, 3.5, 6, 2, 12], total: 41.5 },
+        { place: 2,  team: "Босх с вами", rounds: [5, 0, 6, 2, 4, 5, 4, 12], total: 38 },
+        { place: 3,  team: "дюдюки барбидоскские", rounds: [4, 1, 5, 3, 4.5, 3, 2, 14], total: 36.5 },
+        { place: 4,  team: "Мысли вслух", rounds: [3, 2, 6, 2, 4.5, 3, 6, 10], total: 36.5 },
+        { place: 5,  team: "Генератор неслучайных ответов", rounds: [5, 3, 4, 2, 4.5, 4, 4, 9], total: 35.5 },
+        { place: 6,  team: "БоброГусь", rounds: [3, 1, 4, 3, 3, 2, 4, 15], total: 35 },
+        { place: 7,  team: "Молью Поюзанные", rounds: [4, 2, 6, 5, 4.5, 4, 2, 7], total: 34.5 },
+        { place: 8,  team: "Оладушки интернешнл", rounds: [4, 3, 4, 2, 4, 3, 2, 12], total: 34 },
+        { place: 9,  team: "Мама сказала, что я умный", rounds: [4, 3, 4, 2, 5, 6, 2, 7], total: 33 },
+        { place: 10, team: "Примы с Донами", rounds: [6, 3, 5, 3, 4, 2, 4, 6], total: 33 },
+        { place: 11, team: "нурафен", rounds: [3, 2, 4, 3, 2.5, 3, 4, 11], total: 32.5 },
+        { place: 12, team: "Trainy-Drainy", rounds: [4, 2, 5, 2, 4.5, 2, 2, 11], total: 32.5 },
+        { place: 13, team: "Друзь не играет в хоккей", rounds: [5, 4, 5, 0, 3.5, 3, 4, 4], total: 28.5 },
+        { place: 14, team: "Лилигры любят игры", rounds: [2, 3, 5, 2, 3, 3, 0, 10], total: 28 },
+        { place: 15, team: "Одна голова хорошо", rounds: [4, 3, 3, 1, 4, 1, 4, 8], total: 28 },
+        { place: 16, team: "Щиты за 36", rounds: [2, 2, 5, 3, 2.5, 2, 2, 8], total: 26.5 },
+        { place: 17, team: "Мечта палеонтолога", rounds: [3, 2, 4, 1, 3.5, 3, 2, 7], total: 25.5 },
+        { place: 18, team: "Установка видеонаблюдения", rounds: [2, 2, 3, 1, 4.5, 1, 0, 7], total: 20.5 }
+      ]
+    }
   },
 
   /* ================= 2026 (январь) ================= */
   {
-    date: "2026-01-31", organizer: "Квизиум", title: "«Обо всём» #841",
-    venue: "The Tipsy Pub", place: 3, photoUrl: "", photoThumb: ""
-  },
-  {
-    date: "2026-01-31", organizer: "Квизиум", title: "«Обо всем» [Новички] #841",
-    venue: "Жажда", place: 3, photoUrl: "", photoThumb: ""
+    date: "2026-02-14", organizer: "Квизиум", title: "«Обо всём» #845.2",
+    venue: "Lion's Head Pub", place: 5, score: 35.5,
+    photoUrl: "https://findquiz.ru/event/quizium/photo/314032-obo-vsem-845",
+    photoThumb: "https://sun9-85.userapi.com/s/v1/ig2/ENyRpg7NKFoKmD2_pnI1Ob4CzULIq-mB1bfaWlGqeML4Ipd10aafYS7LTfHqy1rLzC6iL6fpHAX0WBeN9Wqi8aCC.jpg?quality=95&as=32x21,48x32,72x48,108x72,160x107,240x160,360x240,480x320,540x360,640x427,720x480,1080x720,1280x854,1440x960,2402x1602&from=bu&cs=640x0",
+    results: {
+      note: "14.02.2026 — Lion's Head Pub • КВИЗИУМ #845.2",
+      roundCount: 8,
+      roundLabels: ["Тур 1", "Тур 2", "Тур 3", "Тур 4", "Тур 5", "Тур 6", "Тур 7", "Тур 8"],
+      team: "Генератор неслучайных ответов",
+      standings: [
+        { place: 1,  team: "Сковородка", rounds: [5, 3, 5, 5, 3.5, 6, 2, 12], total: 41.5 },
+        { place: 2,  team: "Босх с вами", rounds: [5, 0, 6, 2, 4, 5, 4, 12], total: 38 },
+        { place: 3,  team: "дюдюки барбидоскские", rounds: [4, 1, 5, 3, 4.5, 3, 2, 14], total: 36.5 },
+        { place: 4,  team: "Мысли вслух", rounds: [3, 2, 6, 2, 4.5, 3, 6, 10], total: 36.5 },
+        { place: 5,  team: "Генератор неслучайных ответов", rounds: [5, 3, 4, 2, 4.5, 4, 4, 9], total: 35.5 },
+        { place: 6,  team: "БоброГусь", rounds: [3, 1, 4, 3, 3, 2, 4, 15], total: 35 },
+        { place: 7,  team: "Молью Поюзанные", rounds: [4, 2, 6, 5, 4.5, 4, 2, 7], total: 34.5 },
+        { place: 8,  team: "Оладушки интернешнл", rounds: [4, 3, 4, 2, 4, 3, 2, 12], total: 34 },
+        { place: 9,  team: "Мама сказала, что я умный", rounds: [4, 3, 4, 2, 5, 6, 2, 7], total: 33 },
+        { place: 10, team: "Примы с Донами", rounds: [6, 3, 5, 3, 4, 2, 4, 6], total: 33 },
+        { place: 11, team: "нурафен", rounds: [3, 2, 4, 3, 2.5, 3, 4, 11], total: 32.5 },
+        { place: 12, team: "Trainy-Drainy", rounds: [4, 2, 5, 2, 4.5, 2, 2, 11], total: 32.5 },
+        { place: 13, team: "Друзь не играет в хоккей", rounds: [5, 4, 5, 0, 3.5, 3, 4, 4], total: 28.5 },
+        { place: 14, team: "Лилигры любят игры", rounds: [2, 3, 5, 2, 3, 3, 0, 10], total: 28 },
+        { place: 15, team: "Одна голова хорошо", rounds: [4, 3, 3, 1, 4, 1, 4, 8], total: 28 },
+        { place: 16, team: "Щиты за 36", rounds: [2, 2, 5, 3, 2.5, 2, 2, 8], total: 26.5 },
+        { place: 17, team: "Мечта палеонтолога", rounds: [3, 2, 4, 1, 3.5, 3, 2, 7], total: 25.5 },
+        { place: 18, team: "Установка видеонаблюдения", rounds: [2, 2, 3, 1, 4.5, 1, 0, 7], total: 20.5 }
+      ]
+    }
   },
 
   /* ================= 2026 (июнь) — Суперигра ================= */
