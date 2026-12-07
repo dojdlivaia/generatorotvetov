@@ -275,8 +275,7 @@
     const categories = [
       { label: "Призовые места (1–3)", n: GAMES.filter((g) => g.place != null && g.place <= 3).length, cls: "place-win" },
       { label: "Верхняя часть таблицы (4–6)", n: GAMES.filter((g) => g.place != null && g.place >= 4 && g.place <= 6).length, cls: "place-mid" },
-      { label: "Нижняя часть таблицы (7+)", n: GAMES.filter((g) => g.place != null && g.place >= 7).length, cls: "place-low" },
-      { label: "Место не указано", n: GAMES.filter((g) => g.place == null).length, cls: "place-none" }
+      { label: "Нижняя часть таблицы (7+)", n: GAMES.filter((g) => g.place != null && g.place >= 7).length, cls: "place-low" }
     ];
     document.getElementById("resultBars").innerHTML = categories.map((c) => {
       const pct = s.count ? Math.round((c.n / s.count) * 100) : 0;
@@ -526,8 +525,7 @@
         { label: "Доля подиума", get: (st) => `${Math.round(st.winRate)}%` },
         { label: "Лучшее место", get: (st) => st.best == null ? "—" : `<span class="best-place ${st.best <= 3 ? "best-place-" + st.best : ""}">${st.best}</span>` },
         { label: "Сумма баллов", get: (st, org) => fmtPoints(totalPoints(org)) },
-        { label: "Медиана", get: (st) => st.median == null ? "—" : (st.median % 1 ? st.median.toFixed(1) : st.median) },
-        { label: "Без места", get: (st) => st.count - st.rankCount || "—" }
+        { label: "Медиана", get: (st) => st.median == null ? "—" : (st.median % 1 ? st.median.toFixed(1) : st.median) }
       ];
       const perOrg = orgNames.map((org) => computeStats(GAMES.filter((g) => g.organizer === org)));
       tbody.innerHTML = rows.map((r) => `
