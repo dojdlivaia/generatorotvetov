@@ -7,10 +7,42 @@
  */
 const GAMES = [
     /* ================= 2026 (Декабрь) ================= */
-      {
+       {
+    date: "2026-12-09", organizer: "Squiz", title: "#1032.3",
+    venue: "Summer Punch", place: 4, score: 53.5,
+    photoUrl: "https://squiz.ru/photos/msk-1032-3-261209",
+    photoThumb: "https://squiz.ru/storage/v1/object/public/game-photos/9b5a2e0e-23b2-4d94-832f-90e41afd4c8b/d20b906d-a1b5-4f3a-acd0-0809d0e80b2c.jpg",
+    results: {
+      note: "9 декабря 2026, среда • Summer Punch • Squiz #1032.3",
+      roundCount: 7,
+      roundLabels: ["Раунд 1", "Раунд 2", "Раунд 3", "Раунд 4", "Раунд 5", "Раунд 6", "Раунд 7"],
+      team: "Генератор неслучайных ответов",
+      standings: [
+        { place: 1,  team: "Ставки на шпрот", rounds: [5, 12, 5, 5.5, 9, 9, 16], total: 61.5 },
+        { place: 2,  team: "Миндальная связь", rounds: [5, 12, 7, 5, 6, 5, 18], total: 58 },
+        { place: 3,  team: "Агамемношная", rounds: [4, 12, 5, 2.5, 7.5, 7, 18], total: 56 },
+        { place: 4,  team: "Генератор неслучайных ответов", rounds: [4, 12, 5, 4, 4.5, 6, 18], total: 53.5 },
+        { place: 5,  team: "Who knew, как говорится", rounds: [5, 10, 6, 4, 4.5, 5, 18], total: 52.5 },
+        { place: 6,  team: "Коктейль \"Слезы СОЧЛа\"", rounds: [4, 12, 7, 4.5, 3, 6, 15], total: 51.5 },
+        { place: 7,  team: "Зов нового года", rounds: [4, 12, 4, 4, 3, 5, 18], total: 50 },
+        { place: 8,  team: "Кораблик безнадежности", rounds: [6, 10, 4, 4.5, 6, 6, 13], total: 49.5 },
+        { place: 9,  team: "Свинсоны", rounds: [4, 12, 6, 4.5, 3, 5, 13], total: 47.5 },
+        { place: 10, team: "Дорогая, на твоё усмотрение", rounds: [5, 12, 5, 4, 0, 5, 14], total: 45 },
+        { place: 11, team: "Министерство запоздалых идей", rounds: [3, 8, 5, 4, 1.5, 5, 13], total: 39.5 },
+        { place: 12, team: "Агенты под прикрытием пледа", rounds: [2, 10, 3, 4, 0, 7, 13], total: 39 },
+        { place: 13, team: "Умные, пока молчим", rounds: [2, 8, 2, 2.5, 0, 4, 18], total: 36.5 },
+        { place: 14, team: "Кююша ставит на все ответы звездочки", rounds: [4, 7, 4, 4, 1.5, 3, 13], total: 36.5 },
+        { place: 15, team: "Отец и дети", rounds: [3, 4, 5, 3.5, 1.5, 3, 10], total: 30 },
+        { place: 16, team: "Первое свидание втроем", rounds: [3, 7, 2, 5, 0, 4, 9], total: 30 },
+        { place: 17, team: "Департамент по делам всезнаек", rounds: [4, 5, 5, 3.5, 1.5, 5, 3], total: 27 }
+      ]
+    }
+  },
+    {
     date: "2026-12-05", organizer: "Мозгва", title: "Зачетная 1001 День 3",
     venue: "Квиз & Коктейль Холл (Тверская 6с2)", place: 3, score: 46,
-    photoUrl: "", photoThumb: "",
+    photoUrl: "https://findquiz.ru/event/mozgva/photo/357573-zachetnaya-1001-den-3", 
+    photoThumb: "https://sun9-52.userapi.com/s/v1/ig2/nJrIF4fbrOO44IXVs-LQdo1sk4AXgWCqtiW-ayqGLhDUmbSPqAZzvH2Eg2edSsmT66-748axrxJ9vCFkxyM83UjPRUYWkA.jpg?quality=95&as=32x21,48x32,72x48,108x72,160x107,240x160,360x240,480x320,540x360,640x427,720x480,1080x720,1280x853,1440x960,2000x1333&from=bu&cs=640x0",
     results: {
       note: "05.12.2026 • Квиз & Коктейль Холл (Тверская 6с2) • «Мозгва» — Зачетная 1001 День 3",
       roundCount: 7,
