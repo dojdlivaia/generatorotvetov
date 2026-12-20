@@ -7,7 +7,36 @@
  */
 const GAMES = [
     /* ================= 2026 (Декабрь) ================= */
-       {
+    {
+  "date": "2026-12-16",
+  "organizer": "Эйнштейн Party",
+  "title": "Итоги года: 2026 №1_1",
+  "venue": "Гадкий Койот",
+  "photoUrl": "https://findquiz.ru/event/einstein-party/photo/357836-itogi-goda-2026-1-1",
+  "photoThumb": "https://sun9-46.userapi.com/s/v1/ig2/oij_9bi3D3fBJMqdSW_SoBsbfpAAwl5qbKdbKnh0vHOR10ijWmhKZaokR2OY2jEUFqSaQoGUUIvcZphCDBT33Q-e.jpg?quality=95&as=32x48,48x72,72x108,108x162,160x240,240x359,360x539,480x719,540x809,640x958,720x1078,1080x1617,1280x1917,1282x1920&from=bu&cs=640x0",
+  "results": {
+    "note": "16 декабря 2026, среда • Гадкий Койот • Einstein Party — Итоги года: 2026 №1_1",
+    "roundCount": 8,
+    "roundLabels": ["ТУР №1", "ТУР №2", "ТУР №3", "ТУР №4", "ТУР №5", "ТУР №6", "ТУР №7", "ТУР №8"],
+    "team": "Генератор неслучайных ответов",
+    "standings": [
+      { "place": 1, "team": "Лохматый лысый GPT", "rounds": [4, 6, 4, 4.5, 5, 12, 12, 17], "total": 64.5 },
+      { "place": 2, "team": "Russian girls", "rounds": [3, 6, 5, 4, 4, 4, 9, 16], "total": 51 },
+      { "place": 3, "team": "Контрольная точка G", "rounds": [3, 6, 3, 3.5, 2, 8, 8, 17], "total": 50.5 },
+      { "place": 4, "team": "Котик на шпажке", "rounds": [3, 6, 3, 3.5, 3, 12, 8, 12], "total": 50.5 },
+      { "place": 5, "team": "Трутовик Трудовика", "rounds": [3, 6, 3, 2.5, 3, 8, 9, 14], "total": 48.5 },
+      { "place": 6, "team": "Запрещенное вложение", "rounds": [4, 6, 4, 3, 4, 0, 9, 16], "total": 46 },
+      { "place": 7, "team": "Генератор неслучайных ответов", "rounds": [5, 6, 2, 2.5, 2, 6, 8, 14], "total": 45.5 },
+      { "place": 8, "team": "Подъежики", "rounds": [2, 5, 3, 3, 2, 0, 10, 15], "total": 40 },
+      { "place": 9, "team": "Московские Вехотки", "rounds": [1, 5, 2, 4.5, 1, 0, 7, 16], "total": 36.5 },
+      { "place": 10, "team": "Девчонки, дед и бородатый", "rounds": [3, 6, 1, 3.5, 1, 0, 8, 12], "total": 34.5 },
+      { "place": 11, "team": "Опоздуны", "rounds": [4, 6, 1, 2.5, 5, 0, 7, 9], "total": 34.5 },
+      { "place": 12, "team": "Дима Горгон", "rounds": [3, 5, 0, 3.5, 2, 3, 4, 11], "total": 31.5 },
+      { "place": 13, "team": "Надъежики", "rounds": [2, 4, 0, 2.5, 2, -2, 4, 9], "total": 21.5 }
+    ]
+  }
+}
+    {
     date: "2026-12-09", organizer: "Squiz", title: "#1032.3",
     venue: "Summer Punch", place: 4, score: 53.5,
     photoUrl: "https://squiz.ru/photos/msk-1032-3-261209",
