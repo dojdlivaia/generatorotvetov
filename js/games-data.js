@@ -35,7 +35,7 @@ const GAMES = [
       { "place": 13, "team": "Надъежики", "rounds": [2, 4, 0, 2.5, 2, -2, 4, 9], "total": 21.5 }
     ]
   }
-}
+},
     {
     date: "2026-12-09", organizer: "Squiz", title: "#1032.3",
     venue: "Summer Punch", place: 4, score: 53.5,
