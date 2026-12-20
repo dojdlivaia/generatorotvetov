@@ -13,7 +13,7 @@ const GAMES = [
     photoUrl: "",
     photoThumb: "",
     results: {
-      note: "21.12.2026 — "Lion\'s Head Pub • КВИЗИУМ #933",
+      note: "21.12.2026 • Lion\'s Head Pub • КВИЗИУМ #933",
       roundCount: 8,
       roundLabels: ["Тур 1", "Тур 2", "Тур 3", "Тур 4", "Тур 5", "Тур 6", "Тур 7", "Тур 8"],
       team: "Генератор неслучайных ответов",
