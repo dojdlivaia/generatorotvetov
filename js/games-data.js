@@ -7,6 +7,33 @@
  */
 const GAMES = [
     /* ================= 2026 (Декабрь) ================= */
+   {
+    date: "2026-12-21", organizer: "Квизиум", title: "#933",
+    venue: "Lion's Head Pub", place: 1, score: 53,
+    photoUrl: "",
+    photoThumb: "",
+    results: {
+      note: "21.12.2026 — "Lion's Head Pub • КВИЗИУМ #933",
+      roundCount: 8,
+      roundLabels: ["Тур 1", "Тур 2", "Тур 3", "Тур 4", "Тур 5", "Тур 6", "Тур 7", "Тур 8"],
+      team: "Генератор неслучайных ответов",
+      standings: [
+        { place: 1,  team: "Генератор неслучайных ответов", rounds: [5, 4, 6, 3, 5, 6, 8, 16], total: 53 },
+        { place: 2,  team: "Филькины грамоты", rounds: [5, 5, 5, 4, 5, 7, 6, 13], total: 50 },
+        { place: 3,  team: "Кот Шрёдингера", rounds: [5, 4, 5, 4, 4, 4, 2, 16], total: 44 },
+        { place: 4,  team: "Шансы есть", rounds: [5, 3, 6, 2, 4.5, 5, 4, 14], total: 43.5 },
+        { place: 5,  team: "69 корочек от пиццы", rounds: [5, 4, 6, 3, 4.5, 4, 2, 11], total: 39.5 },
+        { place: 6,  team: "Точка сбора", rounds: [1, 3, 4, 3, 4.5, 3, 4, 16], total: 38.5 },
+        { place: 7,  team: "Железные бобры", rounds: [6, 4, 6, 3, 3.5, 0, 2, 14], total: 38.5 },
+        { place: 8,  team: "Носохвост", rounds: [4, 3, 4, 4, 4.5, 4, 0, 11], total: 34.5 },
+        { place: 9,  team: "Котоёжики", rounds: [5, 5, 3, 2, 3.5, 2, 4, 8], total: 32.5 },
+        { place: 10, team: "Наутилус", rounds: [1, 4, 5, 3, 4.5, 2, 4, 8], total: 31.5 },
+        { place: 11, team: "Мачете не эсэмэсит", rounds: [3, 2, 4, 2, 2.5, -1, 2, 5], total: 19.5 },
+        { place: 12, team: "Недра Чили", rounds: [2, 1, 5, 2, 1.5, -2, 0, 7], total: 16.5 },
+        { place: 13, team: "Конь и чай", rounds: [3, 2, 3, 1, 1, 0, 0, 6], total: 16 }
+      ]
+    }
+},
     {
   "date": "2026-12-16",
   "organizer": "Эйнштейн Party",
