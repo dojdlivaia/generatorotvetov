@@ -15,7 +15,7 @@ const GAMES = [
   "photoUrl": "https://findquiz.ru/event/einstein-party/photo/357836-itogi-goda-2026-1-1",
   "photoThumb": "https://sun9-46.userapi.com/s/v1/ig2/oij_9bi3D3fBJMqdSW_SoBsbfpAAwl5qbKdbKnh0vHOR10ijWmhKZaokR2OY2jEUFqSaQoGUUIvcZphCDBT33Q-e.jpg?quality=95&as=32x48,48x72,72x108,108x162,160x240,240x359,360x539,480x719,540x809,640x958,720x1078,1080x1617,1280x1917,1282x1920&from=bu&cs=640x0",
   "results": {
-    "note": "16 декабря 2026, среда • Гадкий Койот • Einstein Party — Итоги года: 2026 №1_1",
+    "note": "16 декабря 2026, среда • Гадкий Койот • Эйнштейн Party — Итоги года: 2026 №1_1",
     "roundCount": 8,
     "roundLabels": ["ТУР №1", "ТУР №2", "ТУР №3", "ТУР №4", "ТУР №5", "ТУР №6", "ТУР №7", "ТУР №8"],
     "team": "Генератор неслучайных ответов",
