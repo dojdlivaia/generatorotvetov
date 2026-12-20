@@ -9,7 +9,7 @@ const GAMES = [
     /* ================= 2026 (Декабрь) ================= */
    {
     date: "2026-12-21", organizer: "Квизиум", title: "#933",
-    venue: "Lion's Head Pub", place: 1, score: 53,
+    venue: "Lion\'s Head Pub", place: 1, score: 53,
     photoUrl: "",
     photoThumb: "",
     results: {
