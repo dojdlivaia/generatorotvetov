@@ -10,8 +10,8 @@ const GAMES = [
    {
     date: "2026-12-21", organizer: "Квизиум", title: "#933",
     venue: "Lion's Head Pub", place: 1, score: 53,
-    photoUrl: "",
-    photoThumb: "",
+    photoUrl: "https://findquiz.ru/event/quizium/photo/361106-obo-vsem-933",
+    photoThumb: "https://sun9-6.userapi.com/s/v1/ig2/O8nGqlQe2U1q9YAJ9jefHUjiQjVRtNYSVY1QkWsry4BoDlDlIxRL871svZAATFd9faMJ_b4M1egcKYEGIoEma_1I.jpg?quality=95&as=32x21,48x32,72x48,108x72,160x107,240x160,360x240,480x320,540x360,640x427,720x480,1080x720,1280x854,1440x961,2400x1601&from=bu&cs=2400x0",
     results: {
       note: "21.12.2026 • Lion's Head Pub • КВИЗИУМ #933",
       roundCount: 8,
