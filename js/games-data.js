@@ -8,6 +8,46 @@
 const GAMES = [
     /* ================= 2026 (Декабрь) ================= */
    {
+  "date": "2026-12-24",
+  "organizer": "Squiz",
+  "title": "#1036.3",
+  "venue": "Золберг",
+  "place": 12,
+  "score": 41.5,
+  "photoUrl": "https://squiz.ru/photos/msk-1036-3-261224",
+  "photoThumb": "https://squiz.ru/storage/v1/object/public/game-photos/5cacf31c-4556-416e-9c55-e81de7227f62/a1591c75-3491-4f47-a826-220e97572164.jpg",
+  "results": {
+    "note": "24 декабря 2026, четверг • Золберг • Squiz — #1036.3",
+    "roundCount": 7,
+    "roundLabels": ["Раунд 1", "Раунд 2", "Раунд 3", "Раунд 4", "Раунд 5", "Раунд 6", "Раунд 7"],
+    "team": "Генератор неслучайных ответов",
+    "standings": [
+      { "place": 1,  "team": "Назло Рекордам", "rounds": [6, 10, 6, 5.5, 9, 7, 18], "total": 61.5 },
+      { "place": 2,  "team": "Омерзительная Балтика Восьмёрка", "rounds": [6, 7, 4, 5.5, 7.5, 7, 18], "total": 55 },
+      { "place": 3,  "team": "Точка GE", "rounds": [5, 9, 5, 5.5, 4.5, 10, 10], "total": 49 },
+      { "place": 4,  "team": "Q&J", "rounds": [6, 6, 6, 4.5, 7.5, 8, 10], "total": 48 },
+      { "place": 5,  "team": "Фенхель", "rounds": [5, 6, 5, 5, 9, 7, 10], "total": 47 },
+      { "place": 6,  "team": "Румпельштильцхен", "rounds": [7, 9, 5, 5, 9, 7, 4], "total": 46 },
+      { "place": 7,  "team": "Откройте форточку", "rounds": [5, 6, 6, 4.5, 9, 8, 7], "total": 45.5 },
+      { "place": 8,  "team": "Я поймал снитч", "rounds": [6, 8, 6, 6, 1.5, 7, 9], "total": 43.5 },
+      { "place": 9,  "team": "Послица, министерский советник и банкир", "rounds": [6, 6, 5, 5, 9, 5, 7], "total": 43 },
+      { "place": 10, "team": "Важные индюки", "rounds": [5, 6, 3, 4.5, 6, 8, 10], "total": 42.5 },
+      { "place": 11, "team": "OnlyFuns", "rounds": [7, 9, 6, 5, 3, 8, 4], "total": 42 },
+      { "place": 12, "team": "Генератор неслучайных ответов", "rounds": [4, 5, 6, 5, 7.5, 7, 7], "total": 41.5 },
+      { "place": 13, "team": "Пришли Полить Пивка", "rounds": [6, 4, 6, 5, 4.5, 6, 6], "total": 37.5 },
+      { "place": 14, "team": "Русалочки", "rounds": [4, 6, 5, 4.5, 1.5, 5, 7], "total": 33 },
+      { "place": 15, "team": "Не к нам вопрос", "rounds": [4, 6, 6, 5.5, 1.5, 6, 4], "total": 33 },
+      { "place": 16, "team": "Где наша не поставляла", "rounds": [5, 3, 6, 5.5, 3, 7, 3], "total": 32.5 },
+      { "place": 17, "team": "Оливье с пивом", "rounds": [4, 6, 6, 4, 7.5, 4, 1], "total": 32.5 },
+      { "place": 18, "team": "Кусь булку", "rounds": [4, 5, 3, 5, 3, 5, 4], "total": 29 },
+      { "place": 19, "team": "Отомстители", "rounds": [5, 7, 3, 4, 1.5, 5, 2], "total": 27.5 },
+      { "place": 20, "team": "Мамы могут", "rounds": [4, 5, 5, 4.5, 1.5, 4, 2], "total": 26 },
+      { "place": 21, "team": "Старею, память ни к черту", "rounds": [5, 5, 2, 4.5, 1.5, 6, -2], "total": 22 },
+      { "place": 22, "team": "Цитрус", "rounds": [4, 1, 3, 4.5, 1.5, 3, -4], "total": 13 }
+    ]
+  }
+},
+    {
     date: "2026-12-21", organizer: "Квизиум", title: "#933",
     venue: "Lion's Head Pub", place: 1, score: 53,
     photoUrl: "https://findquiz.ru/event/quizium/photo/361106-obo-vsem-933",
