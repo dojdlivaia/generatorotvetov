@@ -516,11 +516,18 @@
       const rows = [
         { label: "Игр сыграно", get: (st, org) => st.count },
         { label: "Призовых (топ-3)", get: (st) => {
-            const parts = [];
-            if (st.firstGold > 0) parts.push(`🥇${st.firstGold}`);
-            if (st.silvers > 0) parts.push(`🥈${st.silvers}`);
-            if (st.bronzes > 0) parts.push(`🥉${st.bronzes}`);
-            return parts.length ? parts.join(" · ") : "—";
+            // Мини-подиум вместо строки медалей: ступени в порядке 2–1–3,
+            // количество призов написано прямо на ступени. Нулевые ступени
+            // приглушены (класс .zero), но остаются на месте — подиум у всех
+            // организаторов имеет одинаковую форму и легко сравнивается.
+            const total = st.firstGold + st.silvers + st.bronzes;
+            if (!total) return "—";
+            const step = (n, cls, place) => `
+              <span class="podium-col">
+                <span class="podium-bar ${cls}${n ? "" : " zero"}" title="${place} место: ${n}">${n}</span>
+                <span class="podium-place">${place}</span>
+              </span>`;
+            return `<span class="podium" title="1 место: ${st.firstGold} · 2 место: ${st.silvers} · 3 место: ${st.bronzes}">${step(st.silvers, "step-2", 2)}${step(st.firstGold, "step-1", 1)}${step(st.bronzes, "step-3", 3)}</span>`;
           } },
         { label: "Доля подиума", get: (st) => `${Math.round(st.winRate)}%` },
         { label: "Лучшее место", get: (st) => st.best == null ? "—" : `<span class="best-place ${st.best <= 3 ? "best-place-" + st.best : ""}">${st.best}</span>` },
@@ -666,6 +673,56 @@
     });
   }
 
+  /* ---------- Новогодняя тема ---------- */
+  // Отдельная переключаемая тема: класс .newyear на <body> + снег.
+  // С 15 декабря по 14 января тема включается сама, но решение
+  // пользователя (localStorage) всегда важнее автосезона.
+  function initNewYearTheme() {
+    const KEY = "ny-theme"; // "on" | "off" | null (выбор ещё не сделан)
+    const btn = document.getElementById("themeToggle");
+    if (!btn) return;
+
+    const now = new Date();
+    const y = now.getFullYear();
+    const inSeason = now >= new Date(y, 11, 15) || now <= new Date(y, 0, 14);
+    const saved = localStorage.getItem(KEY);
+
+    function buildSnow() {
+      if (document.querySelector(".ny-snow")) return;
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      const wrap = document.createElement("div");
+      wrap.className = "ny-snow";
+      wrap.setAttribute("aria-hidden", "true");
+      for (let i = 0; i < 28; i++) {
+        const f = document.createElement("i");
+        f.textContent = "❄";
+        f.style.left = (Math.random() * 100).toFixed(1) + "vw";
+        f.style.fontSize = (10 + Math.random() * 14).toFixed(0) + "px";
+        f.style.animationDuration = (7 + Math.random() * 9).toFixed(1) + "s";
+        f.style.animationDelay = (-Math.random() * 14).toFixed(1) + "s";
+        f.style.opacity = (0.35 + Math.random() * 0.45).toFixed(2);
+        wrap.appendChild(f);
+      }
+      document.body.appendChild(wrap);
+    }
+
+    function apply(on) {
+      document.body.classList.toggle("newyear", on);
+      btn.classList.toggle("active", on);
+      btn.setAttribute("aria-pressed", String(on));
+      if (on) buildSnow();
+      else document.querySelector(".ny-snow")?.remove();
+    }
+
+    apply(saved ? saved === "on" : inSeason);
+
+    btn.addEventListener("click", () => {
+      const on = !document.body.classList.contains("newyear");
+      localStorage.setItem(KEY, on ? "on" : "off");
+      apply(on);
+    });
+  }
+
   /* ---------- Инициализация ---------- */
   document.addEventListener("DOMContentLoaded", () => {
     document.getElementById("year").textContent = new Date().getFullYear();
@@ -680,5 +737,6 @@
     renderOrganizers();
     renderPhotos();
     setupNav();
+    initNewYearTheme();
   });
 })();
