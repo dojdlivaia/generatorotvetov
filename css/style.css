@@ -455,8 +455,14 @@ a { color: var(--accent); text-decoration: none; }
   padding: 10px 6px;
   text-align: center;
 }
-.organizer-stats strong { display: block; font-size: 20px; color: var(--accent); }
-.organizer-stats span { font-size: 11px; color: var(--muted); }
+.organizer-stats strong { display: block; font-size: 22px; color: var(--accent); line-height: 1.15; }
+/* подписи метрик в карточках: крупнее и контрастнее, чем было (было 11px / --muted) */
+.organizer-stats span {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #ccd2ee;
+  line-height: 1.25;
+}
 .organizer-best { font-size: 13px; color: var(--muted); margin-bottom: 14px; }
 .organizer-games { list-style: none; display: flex; flex-direction: column; gap: 8px; }
 .organizer-games li {
@@ -479,6 +485,25 @@ a { color: var(--accent); text-decoration: none; }
 .org-summary-wrap { margin-bottom: 32px; }
 .org-summary-table th:first-child, .org-summary-table td:first-child { text-align: left; }
 .org-row-label { font-weight: 700; color: var(--muted); white-space: nowrap; }
+
+/* Подиум в строке «Призовых (топ-3)» сводной таблицы организаторов.
+   Вместо нагромождения медалей — мини-подиум: три ступени
+   (серебро–золото–бронза, как на настоящем подиуме), количество призов
+   написано прямо на ступени. Нулевые ступени приглушены. */
+.podium { display: inline-flex; align-items: flex-end; gap: 5px; }
+.podium-col { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.podium-bar {
+  min-width: 32px; padding: 0 5px;
+  display: grid; place-items: center;
+  border-radius: 6px 6px 2px 2px;
+  font-weight: 900; font-size: 14px; line-height: 1;
+  color: #14182f;
+}
+.podium-bar.step-1 { height: 42px; background: linear-gradient(180deg, #ffe08a, #eeb62b); }
+.podium-bar.step-2 { height: 30px; background: linear-gradient(180deg, #eef1f8, #b7c1d9); }
+.podium-bar.step-3 { height: 22px; background: linear-gradient(180deg, #f3c49e, #d68f52); }
+.podium-bar.zero { background: rgba(255, 255, 255, .07); color: rgba(154, 160, 199, .5); font-size: 11px; }
+.podium-place { font-size: 10px; font-weight: 700; color: var(--muted); line-height: 1; }
 
 /* ---------- Фото ---------- */
 .photos-grid {
@@ -615,6 +640,16 @@ a { color: var(--accent); text-decoration: none; }
   .org-summary-table th, .org-summary-table td { padding: 8px 8px; }
 
   .section { padding: 56px 0; }
+
+  /* подиум на мобильных: компактнее */
+  .podium { gap: 3px; }
+  .podium-bar { min-width: 26px; font-size: 12.5px; }
+  .podium-bar.step-1 { height: 34px; }
+  .podium-bar.step-2 { height: 24px; }
+  .podium-bar.step-3 { height: 18px; }
+
+  /* подписи строк сводной таблицы переносятся, а не обрезаются */
+  .org-row-label { white-space: normal; }
 }
 
 /* ===== Подробные результаты по турам (аккордеон в таблице игр) ===== */
@@ -683,8 +718,128 @@ tr.game-row.expanded .expand-icon { transform: rotate(90deg); }
 .games-table col.gc-expand  { width: 8%; }
 .games-table td { overflow-wrap: break-word; }
 
-/* Подсветка лучшего места в сводной таблице организаторов */
-.best-place { font-weight: 700; }
-.best-place-1 { color: #ffd75e; }
-.best-place-2 { color: #cfd6e4; }
-.best-place-3 { color: #e0a370; }
+/* Подсветка лучшего места (сводная таблица + карточки организаторов) */
+.best-place { font-weight: 800; }
+.best-place-1 { color: #ffd75e; text-shadow: 0 0 12px rgba(255, 215, 94, .4); }
+.best-place-2 { color: #dfe5f2; text-shadow: 0 0 12px rgba(207, 214, 228, .3); }
+.best-place-3 { color: #eab488; text-shadow: 0 0 12px rgba(224, 163, 112, .3); }
+
+/* =========================================================
+   НОВОГОДНЯЯ ТЕМА (включается классом .newyear на <body>).
+   Хвоя (гирлянда в шапке, ёлки у заголовков), мандарины,
+   шапка Деда Мороза на логотипе, снег. Переключатель —
+   кнопка #themeToggle в шапке, состояние — в localStorage.
+   ========================================================= */
+body.newyear {
+  --bg: #0b1d17;          /* тёмная хвоя вместо тёмно-синего */
+  --bg-soft: #10251d;
+  --card: #143127;
+  --card-hover: #1a3d30;
+  --accent: #ffb347;      /* мандариновый вместо золотого */
+}
+
+/* Гирлянда из хвои с огоньками, свисающая с нижнего края шапки */
+body.newyear .site-header::after {
+  content: "";
+  position: absolute;
+  left: 0; right: 0; bottom: -11px;
+  height: 12px;
+  background:
+    radial-gradient(circle at 10px 0, #2e9e5b 0 5px, #1c6e3c 5px 7px, rgba(0,0,0,0) 7.5px) 0 0 / 20px 12px repeat-x,
+    radial-gradient(circle at 4px 8px, #ffd166 0 1.6px, rgba(0,0,0,0) 2.2px) 0 0 / 40px 12px repeat-x,
+    radial-gradient(circle at 14px 9px, #ff6b6b 0 1.6px, rgba(0,0,0,0) 2.2px) 10px 0 / 40px 12px repeat-x;
+  pointer-events: none;
+}
+
+/* Шапка Деда Мороза на кубике-логотипе */
+body.newyear .logo-dice { position: relative; }
+body.newyear .logo-dice::before {
+  content: "";
+  position: absolute; top: -12px; left: 0;
+  border-left: 8px solid transparent;
+  border-right: 10px solid transparent;
+  border-bottom: 15px solid #e63946;
+  transform: rotate(-16deg);
+}
+body.newyear .logo-dice::after {
+  content: "";
+  position: absolute; top: -14px; left: 14px;
+  width: 7px; height: 7px; border-radius: 50%;
+  background: #fff;
+}
+
+/* Хвоинка перед заголовком секции, мандарин после */
+body.newyear .section-title::before { content: "🌲 "; }
+body.newyear .section-title::after { content: " 🍊"; }
+
+/* Декор в hero: ёлка выглядывает из-за карточки результатов,
+   мандарин отдыхает у её подножия */
+body.newyear .hero-card { position: relative; }
+body.newyear .hero-card::before {
+  content: "🎄";
+  position: absolute;
+  top: -30px; right: -4px;
+  font-size: 46px;
+  filter: drop-shadow(0 6px 12px rgba(0, 0, 0, .4));
+  animation: ny-float 4s ease-in-out infinite;
+}
+body.newyear .hero-card::after {
+  content: "🍊";
+  position: absolute;
+  bottom: -13px; left: 16px;
+  font-size: 24px;
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, .4));
+  animation: ny-float 5s ease-in-out infinite reverse;
+}
+@keyframes ny-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+/* Кнопка-переключатель темы в шапке */
+.theme-toggle {
+  flex: none;
+  width: 40px; height: 40px;
+  display: grid; place-items: center;
+  font-size: 18px; line-height: 1;
+  background: rgba(255, 255, 255, .06);
+  border: 1px solid rgba(255, 255, 255, .1);
+  border-radius: 999px;
+  cursor: pointer;
+  transition: .2s;
+}
+.theme-toggle:hover { background: rgba(255, 255, 255, .12); transform: scale(1.06); }
+.theme-toggle.active {
+  background: rgba(255, 179, 71, .18);
+  border-color: rgba(255, 179, 71, .5);
+  box-shadow: 0 0 12px rgba(255, 179, 71, .35);
+}
+
+/* Снег (элементы .ny-snow генерирует js/main.js) */
+.ny-snow {
+  position: fixed; inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 90;
+}
+.ny-snow i {
+  position: absolute; top: -6vh;
+  color: #cfe3ff;
+  font-style: normal;
+  animation: ny-snowfall linear infinite;
+}
+@keyframes ny-snowfall {
+  0% { transform: translateY(-6vh) translateX(0); }
+  100% { transform: translateY(106vh) translateX(4vw); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ny-snow { display: none; }
+  body.newyear .hero-card::before,
+  body.newyear .hero-card::after { animation: none; }
+}
+
+/* Снег не должен перекрывать мобильное меню */
+@media (max-width: 760px) {
+  .main-nav { position: absolute; }
+  .main-nav.open { z-index: 110; }
+}
